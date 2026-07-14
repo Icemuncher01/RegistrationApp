@@ -10,9 +10,9 @@ const app = express();
 
 // Database connection
 const db = mysql.createConnection({
-    host: 'localhost',
-    user: 'root',
-    password: 'RP738964$',
+    host: 'c237-yewyih-mysql.mysql.database.azure.com',
+    user: 'c237_006',
+    password: 'c237006@2026!',
     database: 'C237_usersdb'
 });
 
